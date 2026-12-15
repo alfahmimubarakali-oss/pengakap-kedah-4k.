@@ -21,3 +21,9 @@ Persembahan pentas membuka dan menutup filem. Potongan pantas dan cahaya biru me
 3 min 11 saat · 94.2 MB
 
 Sapaan, senyuman dan suasana di meja makan menjadi tumpuan dalam warna hangat.
+
+### [Jejak Bakti](https://github.com/alfahmimubarakali-oss/pengakap-kedah-4k./raw/refs/heads/variasi-4k/Variasi/04-Jejak-Bakti.mp4)
+
+3 min 06 saat · 89.8 MB
+
+Rakaman hitam putih dengan tajuk beraksen emas. Kemuncaknya ialah penyampaian sumbangan dan penghargaan.
