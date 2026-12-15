@@ -15,3 +15,9 @@ Ketibaan tetamu, ucapan dan penyampaian penghargaan dalam urutan majlis. Sapuan 
 3 min 01 saat · 90.5 MB
 
 Persembahan pentas membuka dan menutup filem. Potongan pantas dan cahaya biru mengiringi peralihan antara dewan dan pentas.
+
+### [Wajah Persaudaraan](https://github.com/alfahmimubarakali-oss/pengakap-kedah-4k./raw/refs/heads/variasi-4k/Variasi/03-Wajah-Persaudaraan.mp4)
+
+3 min 11 saat · 94.2 MB
+
+Sapaan, senyuman dan suasana di meja makan menjadi tumpuan dalam warna hangat.
