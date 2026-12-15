@@ -1,0 +1,11 @@
+# Majlis Makan Malam Amal Majlis Pengakap Negeri Kedah
+
+12 Disember 2026 · The Everly Putrajaya
+
+Pilih tajuk untuk memuat turun satu video penuh. Semua video tanpa audio dan menggunakan format MP4 HEVC pada 3840 × 2160, 24 bingkai sesaat. Rakaman asal telah dinaikkan resolusinya. Jika perlu, gunakan VLC untuk memainkan video.
+
+### [Seri Malam](https://github.com/alfahmimubarakali-oss/pengakap-kedah-4k./raw/refs/heads/variasi-4k/Variasi/01-Seri-Malam.mp4)
+
+3 min 08 saat · 93.9 MB
+
+Ketibaan tetamu, ucapan dan penyampaian penghargaan dalam urutan majlis. Sapuan cahaya keemasan menghubungkan babak.
