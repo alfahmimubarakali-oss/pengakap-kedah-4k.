@@ -27,3 +27,9 @@ Sapaan, senyuman dan suasana di meja makan menjadi tumpuan dalam warna hangat.
 3 min 06 saat · 89.8 MB
 
 Rakaman hitam putih dengan tajuk beraksen emas. Kemuncaknya ialah penyampaian sumbangan dan penghargaan.
+
+### [Seiring](https://github.com/alfahmimubarakali-oss/pengakap-kedah-4k./raw/refs/heads/variasi-4k/Variasi/05-Seiring.mp4)
+
+3 min 04 saat · 92.2 MB
+
+Dua ketibaan disunting berselang-seli. Kamera kembali kepada kedua-dua tetamu semasa ucapan dan penyerahan bingkai penghargaan.
