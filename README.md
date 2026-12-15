@@ -9,3 +9,9 @@ Pilih tajuk untuk memuat turun satu video penuh. Semua video tanpa audio dan men
 3 min 08 saat · 93.9 MB
 
 Ketibaan tetamu, ucapan dan penyampaian penghargaan dalam urutan majlis. Sapuan cahaya keemasan menghubungkan babak.
+
+### [Rentak Pentas](https://github.com/alfahmimubarakali-oss/pengakap-kedah-4k./raw/refs/heads/variasi-4k/Variasi/02-Rentak-Pentas.mp4)
+
+3 min 01 saat · 90.5 MB
+
+Persembahan pentas membuka dan menutup filem. Potongan pantas dan cahaya biru mengiringi peralihan antara dewan dan pentas.
